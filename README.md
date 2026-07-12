@@ -1,4 +1,5 @@
-Aqui está o passo a passo completo, do zero até o resultado final (com a correção de censurar os valores sensíveis, não os rótulos):
+# Kernel DLP (Data Loss Prevention)
+Projeto parte do lab 06 de MC504, que implementa um módulo de kernel para censura de dados sensíveis em buffers de leitura.
 
 ## 1. Verificar se o driver está compilado e instalado
 
@@ -154,5 +155,3 @@ kernel_dlp: DLP removido!
 ```
 
 ---
-
-Esse fluxo completo (passos 9 a 15) é exatamente o que você deve gravar no vídeo, já que mostra o antes/depois da censura de forma clara e prova, pelos logs, que tudo aconteceu dentro do Kernel.
