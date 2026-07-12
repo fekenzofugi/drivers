@@ -1,0 +1,6 @@
+config KERNEL_DLP
+    default m
+    tristate "KERNEL_DLP Module"
+    help
+        Driver de caractere que atua como um firewall de texto,
+        suportando leitura, escrita e IOCTL.

@@ -1,0 +1,1 @@
+obj-$(CONFIG_KERNEL_DLP) += kernel_dlp.o
